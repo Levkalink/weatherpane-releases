@@ -5,6 +5,36 @@
     <link>https://github.com/Levkalink/weatherpane-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.7.0</title>
+      <pubDate>Sun, 06 Dec 2026 16:12:02 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Added</h3>
+<li>More realistic snow: close flakes are six-pointed ice crystals (dendrites, plates, stars) that spin, tumble and glint, carried by swirling eddies. "Snowflake crystals" switches back to the classic soft flakes.</li>
+<li>New weather: Blizzard, Sakura, Starfall and Fireflies.</li>
+<li>Christmas lights along the top of windows: twinkle, chase or steady.</li>
+<li>A snow plow: a little bulldozer comes by every 5–60 minutes and clears the bottom of the screen or the snowiest window, pushing the snow off the end. "Call now" brings it right away.</li>
+<li>A Christmas tree on the desktop: click it to hang baubles; five light the star.</li>
+<li>Santa flies by once a day and drops a present. Opening it hangs a golden bauble on the tree.</li>
+<li>A Yeti comes for snowmen on the desktop. Hit it with snowballs or click it three times to drive it off.</li>
+<li>The panel has tabs (Weather, Winter, General), and the weather picker is a two-row grid.</li>
+<li>**Wind.** With "Match the weather outside", the real wind speed counts (a north wind used to count as calm). From about 7 m/s:</li>
+  - snow drifts on windows creep downwind and lose powder in the gusts;
+  - snow streams along the bottom of the screen and piles up against the downwind edge;
+  - the living snowman leans into the wind, its scarf streaming.
+<li>The wind sound follows the real wind speed: a gale is heard even on a dry day, with deeper gusts and a howl.</li>
+<li>From 10 m/s a wind symbol appears next to the temperature in the menu bar.</li>
+<li>**Fog** (live weather) rolls over the desktop as a slow veil, densest at the bottom.</li>
+<li>**A rainbow** fades in for about a minute when daytime rain stops.</li>
+<li>**Hoarfrost** creeps in from the desktop corners below −10 °C (live weather).</li>
+<li>**Icicles** grow under thawing snow on windows and drip onto the glass. A shake snaps them off.</li>
+<li>**Festive lights in December** (December 1 to January 10, can be turned off): a garland along the top of the desktop that sways in gusts and when brushed with the cursor.</li>
+<h3>Fixed</h3>
+<li>The panel could be taller than the space under the menu bar on some screens.</li>]]></description>
+      <enclosure url="https://github.com/Levkalink/weatherpane-releases/releases/download/v1.7.0/Weatherpane-1.7.0.zip" type="application/octet-stream" sparkle:edSignature="sE2d26UBbJfhNx3D+ST0kUhj3wTtSYCQaAHVHL/7rvbjPyx7SbwDgvyNTGnIk2qvnAQy4Bjv+UZQnGiXKy5mAw==" length="2757620"/>
+    </item>
+    <item>
       <title>Version 1.5.0</title>
       <pubDate>Mon, 16 Nov 2026 06:37:43 +0000</pubDate>
       <sparkle:version>7</sparkle:version>
