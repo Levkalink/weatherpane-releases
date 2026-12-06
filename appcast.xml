@@ -5,6 +5,23 @@
     <link>https://github.com/Levkalink/weatherpane-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.8.0</title>
+      <pubDate>Sun, 06 Dec 2026 17:11:04 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Added</h3>
+<li>**Hang your own lights.** "Hang lights…" in the Winter tab: click where a string starts and where it ends, on a window or on the desktop. Strings on windows move with the window. "Undo" and "Remove mine" take them down; "On top of every window" turns the automatic strings off.</li>
+<li>New window lights: faceted glass bulbs with a socket and filament, a twisted two-core wire that droops between hooks, and a soft spill of coloured light.</li>
+<li>A new Christmas tree: layered snowy boughs, a trunk, a spiral of lights and a glowing star. Plant up to three trees ("Plant another"), and choose what a click hangs: baubles, candy canes or lights.</li>
+<li>A snowball that falls off a window breaks into snow where it lands.</li>
+<li>Starfall: now and then a meteor hits the top of a window and bursts into sparks.</li>
+<li>Sakura petals settle on window edges and the bottom of the screen.</li>
+<li>Fireflies gather around the cursor when it rests, and scatter when it moves.</li>
+<li>**Painted wallpapers** (new Wallpaper tab): nine landscapes — Winter, Christmas, Autumn, Spring, Rain, Stars, Lake, Fireflies, Santa — each at eight times of day. With "Day and night" the picture follows the clock; otherwise pick one time of day. Applied to every display; your own wallpaper comes back when you turn it off.</li>]]></description>
+      <enclosure url="https://github.com/Levkalink/weatherpane-releases/releases/download/v1.8.0/Weatherpane-1.8.0.zip" type="application/octet-stream" sparkle:edSignature="nituUDVZciUdXkGINehln1F63cgBelGW/76xG/gnjRo+JmHc7SQ3uAFktmj+gc3/sZRAQ9NPJ+120JTBRu9IAQ==" length="3033410"/>
+    </item>
+    <item>
       <title>Version 1.7.0</title>
       <pubDate>Sun, 06 Dec 2026 16:12:02 +0000</pubDate>
       <sparkle:version>9</sparkle:version>
